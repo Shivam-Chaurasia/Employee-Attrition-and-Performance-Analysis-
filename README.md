@@ -373,12 +373,12 @@ This project successfully transforms a raw, 1,470-row HR dataset into an interac
 ## Author
 
 **Shivam Kumar Chaurasia**
-
 B.Sc. Information Technology (3rd Year)
-
 Guru Nanak College of Arts, Science & Commerce
 
 TCS iON Remote Industry Internship Project (2026)
+
+ Github Repository: https://github.com/Shivam-Chaurasia/Employee-Attrition-and-Performance-Analysis-
 
 This project was developed for academic and learning purposes using a publicly available sample HR analytics dataset.
 
