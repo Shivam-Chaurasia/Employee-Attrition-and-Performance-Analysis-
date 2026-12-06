@@ -380,7 +380,7 @@ Guru Nanak College of Arts, Science & Commerce
 
 TCS iON Remote Industry Internship Project (2026)
 
-* **GitHub:** [@Shivam-Chaurasia](https://www.google.com/search?q=https://github.com/Shivam-Chaurasia)
+
 
 ```
 
