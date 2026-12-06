@@ -380,7 +380,7 @@ Guru Nanak College of Arts, Science & Commerce
 
 TCS iON Remote Industry Internship Project (2026)
 
-
+This project was developed for academic and learning purposes using a publicly available sample HR analytics dataset.
 
 ```
 
